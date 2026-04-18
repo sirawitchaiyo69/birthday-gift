@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+    }
+
+    .container {
+      margin-top: 100px;
+    }
+
+    h1 {
+      font-size: 50px;
+    }
+
+    p {
+      font-size: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background-color: #fff;
+      color: #ff6b81;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ffe0e6;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    img {
+      width: 250px;
+      margin-top: 20px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎉 Happy Birthday 🎉</h1>
+    <p>ถึงคนพิเศษของฉัน ❤️</p>
+
+    <button onclick="showMessage()">กดดูข้อความลับ 💌</button>
+
+    <div id="message" class="hidden">
+      <p>
+        สุขสันต์วันเกิดนะ 🎂<br>
+        ขอให้เธอมีความสุขมาก ๆ<br>
+        อยู่กับฉันไปนาน ๆ นะ 💕
+      </p>
+
+      <img src="https://media.giphy.com/media/3o6ZtaO9BZHcOjmErm/giphy.gif">
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
